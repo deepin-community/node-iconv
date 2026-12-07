@@ -1,3 +1,9 @@
+node-iconv (3.0.1+~3.0.0-1deepin0+rb1) unstable; urgency=medium
+
+  * No source change upload to rebuild against libnode115.
+
+ -- lichenggang <lichenggang@uniontech.com>  Mon, 07 Dec 2026 21:55:28 +0800
+
 node-iconv (3.0.1+~3.0.0-1) unstable; urgency=medium
 
   * Team upload
